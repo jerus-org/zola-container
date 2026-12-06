@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- docs-add CLAUDE.md with agent rules(pr [#85])
+
 ### Fixed
 
 - deps: update rust docker tag to v1.99(pr [#82])
@@ -183,6 +187,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#82]: https://github.com/jerus-org/zola-container/pull/82
 [#83]: https://github.com/jerus-org/zola-container/pull/83
 [#84]: https://github.com/jerus-org/zola-container/pull/84
+[#85]: https://github.com/jerus-org/zola-container/pull/85
 [Unreleased]: https://github.com/jerus-org/zola-container/compare/v1.0.2...HEAD
 [1.0.2]: https://github.com/jerus-org/zola-container/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/jerus-org/zola-container/compare/v1.0.0...v1.0.1
