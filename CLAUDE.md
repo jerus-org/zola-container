@@ -86,9 +86,9 @@ both.
 CircleCI on `jerus-org/circleci-toolkit` (pinned in the `orbs:` block of each
 file, bumped by Renovate).
 
-- Pull requests (`config.yml`): the toolkit `security` job, hadolint, and the
-  `test` job that builds and runs the test stage; hadolint and `test` are
-  skipped on `main`.
+- Pull requests (`config.yml`): commit-signature verification, the toolkit
+  `security` job, hadolint, and the `test` job that builds and runs the test
+  stage; hadolint and `test` are skipped on `main`.
 - Release (`release.yml`, triggered manually): `calculate-versions` works out
   the workspace version and whether `jerusdp/ci-zola:<ZOLA_VERSION>` already
   exists, an approval gate follows, then `toolkit/release_prlog` (the workspace
