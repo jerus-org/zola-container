@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - docs-add CLAUDE.md with agent rules(pr [#85])
 - ci-toolkit 8.1.1, verify commit signatures(pr [#86])
+- chore-add verify-signatures policy(pr [#87])
 
 ### Fixed
 
@@ -190,6 +191,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#84]: https://github.com/jerus-org/zola-container/pull/84
 [#85]: https://github.com/jerus-org/zola-container/pull/85
 [#86]: https://github.com/jerus-org/zola-container/pull/86
+[#87]: https://github.com/jerus-org/zola-container/pull/87
 [Unreleased]: https://github.com/jerus-org/zola-container/compare/v1.0.2...HEAD
 [1.0.2]: https://github.com/jerus-org/zola-container/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/jerus-org/zola-container/compare/v1.0.0...v1.0.1
