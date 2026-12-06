@@ -43,6 +43,9 @@ version. It has no Rust crate of its own.
 - `.circleci/`: `config.yml` (pull-request validation), `release.yml`
   (manually triggered release and image publishing) and `update_prlog.yml`.
 - `sonar-project.properties`, `renovate.json`: analysis and dependency updates.
+- `pcu.toml` holds the `verify-signatures` policy. It is read from `main`, never
+  from the branch under review. Only GitHub App bot addresses go in its allow
+  list; people are trusted by being collaborators with write access.
 - Generated, never edit by hand: `PRLOG.md` (pcu).
 
 ## Development commands
@@ -86,7 +89,8 @@ both.
 CircleCI on `jerus-org/circleci-toolkit` (pinned in the `orbs:` block of each
 file, bumped by Renovate).
 
-- Pull requests (`config.yml`): commit-signature verification, the toolkit
+- Pull requests (`config.yml`): commit-signature verification (reads
+  `pcu.toml` from `main`), the toolkit
   `security` job, hadolint, and the `test` job that builds and runs the test
   stage; hadolint and `test` are skipped on `main`.
 - Release (`release.yml`, triggered manually): `calculate-versions` works out
