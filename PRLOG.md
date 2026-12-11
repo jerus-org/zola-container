@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - deps: update rust docker tag to v1.99(pr [#82])
 - deps: update dependency toolkit to v8(pr [#83])
 - deps: update rust:1.99-slim-trixie docker digest to 59f72d5(pr [#84])
+- deps: update dependency docker to v4.0.2(pr [#89])
 
 ## [1.0.2] - 2026-09-05
 
@@ -192,6 +193,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#85]: https://github.com/jerus-org/zola-container/pull/85
 [#86]: https://github.com/jerus-org/zola-container/pull/86
 [#87]: https://github.com/jerus-org/zola-container/pull/87
+[#89]: https://github.com/jerus-org/zola-container/pull/89
 [Unreleased]: https://github.com/jerus-org/zola-container/compare/v1.0.2...HEAD
 [1.0.2]: https://github.com/jerus-org/zola-container/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/jerus-org/zola-container/compare/v1.0.0...v1.0.1
